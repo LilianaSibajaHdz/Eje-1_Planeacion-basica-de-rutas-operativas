@@ -1,0 +1,167 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f1f5f9;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 25px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.topbar p {
+    margin: 0;
+    font-size: 12px;
+    color: gray;
+}
+
+.top-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar {
+    width: 35px;
+    height: 35px;
+    background: #10b981;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.container {
+    display: flex;
+}
+
+.sidebar {
+    width: 280px;
+    padding: 20px;
+    background: #f8fafc;
+    height: calc(100vh - 70px);
+    overflow-y: auto;
+}
+
+.sidebar h3 {
+    margin-top: 20px;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+    border: 1px solid #eee;
+}
+
+.card.active {
+    border: 2px solid #10b981;
+}
+
+.status {
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 10px;
+}
+
+.green { background: #dcfce7; }
+.blue { background: #dbeafe; }
+.yellow { background: #fef3c7; }
+
+.package {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.package.active {
+    border: 2px solid #10b981;
+}
+
+.tag {
+    background: #dbeafe;
+    padding: 2px 6px;
+    border-radius: 6px;
+    font-size: 11px;
+}
+
+.tag.green {
+    background: #dcfce7;
+}
+
+textarea {
+    resize: none; 
+    width: 100%;
+    height: 80px;
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.btn-ia {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    background: #10b981;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-ia:hover {
+    background: #059669;
+}
+
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+.map-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.map {
+    height: 250px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.map iframe {
+    width: 100%;
+    height: 100%;
+}
+
+.ia-card {
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.ia-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.badge {
+    background: #dcfce7;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
