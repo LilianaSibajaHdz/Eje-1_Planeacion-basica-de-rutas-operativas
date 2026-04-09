@@ -91,4 +91,12 @@ button:hover {
     background: #ea580c;
 }
 
+.error {
+    color: red;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+
+
 

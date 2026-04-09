@@ -18,18 +18,21 @@
         <label>Nombre de usuario</label>
         <div class="input-group">
             <i class="fa fa-user"></i>
-            <input type="text" placeholder="Ingresa tu usuario">
+            <input type="text" id="usuario" placeholder="Ingresa tu usuario">
         </div>
 
         <label>Contraseña</label>
         <div class="input-group">
             <i class="fa fa-lock"></i>
-            <input type="password" placeholder="Ingresa tu contraseña">
-            <i class="fa fa-eye"></i>
+            <input type="password" id="password" placeholder="Ingresa tu contraseña">
         </div>
 
-        <button onclick="abrirModal()">Iniciar Sesión →</button>
+        <p id="error" class="error"></p>
+
+        <button id="loginBtn">Iniciar Sesión →</button>
     </div>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
